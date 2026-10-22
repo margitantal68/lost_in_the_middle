@@ -1,7 +1,10 @@
-# Lost in the Middle (LITM): RAG Evaluation Toolkit
+# Lost in the Middle (LITM): RAG Evaluation
 
 This repository offers a complete toolkit for building, exporting, and evaluating embeddings for the SQuAD 2.0  and LiveRAG datasets. It includes utilities for generating embeddings with Sentence Transformers, exporting them to JSON, and measuring retrieval performance. The repository also provides scripts to generate answers using the llama3.2, gemma2, and Mistral model through vLLM and to evaluate responses using an LLM-as-a-judge approach via vLLM. In addition, it contains all components needed for end-to-end RAG evaluation on SQuAD 2.0 and LiveRAG, including retrievers, rerankers, and evaluation pipelines.
 
+# Paper (under review)
+
+[Position Matters? A Cross-Dataset Study of Lost-in-the-Middle Effects in Retrieval-Augmented Generation](RAG_lost_in_the_middle_springer.pdf)
 
 ## Features
 
